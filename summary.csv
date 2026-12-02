@@ -1,0 +1,5 @@
+,mean MAE,mean MAE (no S5),median MAE,subjects beating FFT,improvement vs FFT %
+FFT + median,12.552,11.06,9.659,,
+LightGBM (residual over FFT),8.018,7.043,5.91,12.0,36.12
+LightGBM + context,7.099,6.338,5.834,13.0,43.443
+MLP + context,6.643,5.886,5.947,13.0,47.075
